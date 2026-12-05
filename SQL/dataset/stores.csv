@@ -1,0 +1,11 @@
+store_id,store_name,city,region,store_type,opened_date
+1,Chandigarh Central,Chandigarh,North,High Street,2020-09-16
+2,Chennai Central,Chennai,South,Mall,2019-05-01
+3,Ahmedabad Central,Ahmedabad,West,High Street,2021-03-17
+4,Pune Central,Pune,West,High Street,2021-03-23
+5,Hyderabad Central,Hyderabad,South,High Street,2021-12-03
+6,Mumbai Central,Mumbai,West,High Street,2018-02-14
+7,Ludhiana Central,Ludhiana,North,Outlet,2020-03-21
+8,Bengaluru Central,Bengaluru,South,High Street,2018-01-17
+9,Bhubaneswar Central,Bhubaneswar,East,Outlet,2021-11-05
+10,Delhi Central,Delhi,North,Outlet,2018-04-11

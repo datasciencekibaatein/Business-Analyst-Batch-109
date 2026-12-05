@@ -1,0 +1,121 @@
+customer_id,customer_name,gender,age,email,city,region,segment,signup_date
+1001,Ananya Sharma,F,65,ananya.sharma1001@example.com,Pune,West,Consumer,2021-10-13
+1002,Riya Verma,F,23,riya.verma1002@example.com,Kolkata,East,Consumer,2021-03-03
+1003,Manish Joshi,M,44,manish.joshi1003@example.com,Delhi,North,Consumer,2024-01-22
+1004,Harpreet Mehta,F,62,harpreet.mehta1004@example.com,Delhi,North,Corporate,2021-11-23
+1005,Vikram Gupta,M,24,vikram.gupta1005@example.com,Ahmedabad,West,Consumer,2023-02-18
+1006,Meera Joshi,F,52,meera.joshi1006@example.com,Pune,West,Corporate,2023-07-30
+1007,Aditya Verma,M,57,aditya.verma1007@example.com,Hyderabad,South,Consumer,2024-07-11
+1008,Meera Joshi,F,60,meera.joshi1008@example.com,Mumbai,West,Corporate,2021-04-04
+1009,Isha Verma,F,35,isha.verma1009@example.com,Mumbai,West,Small Business,2023-02-18
+1010,Meera Singh,F,62,meera.singh1010@example.com,Ahmedabad,West,Consumer,2022-07-01
+1011,Rohan Joshi,M,28,rohan.joshi1011@example.com,Bhubaneswar,East,Consumer,2022-05-17
+1012,Rahul Bansal,M,61,rahul.bansal1012@example.com,Bhubaneswar,East,Corporate,2022-03-26
+1013,Priya Gupta,F,35,,Delhi,North,Corporate,2023-04-02
+1014,Harpreet Bansal,F,43,harpreet.bansal1014@example.com,Ahmedabad,West,Consumer,2023-10-20
+1015,Vikram Mehta,M,52,vikram.mehta1015@example.com,Ludhiana,North,Consumer,2024-02-24
+1016,Harpreet Reddy,M,26,harpreet.reddy1016@example.com,Kolkata,East,Consumer,2022-03-26
+1017,Priya Patel,F,68,priya.patel1017@example.com,Chandigarh,North,Consumer,2021-11-24
+1018,Simran Verma,F,51,simran.verma1018@example.com,Bengaluru,South,Consumer,2023-08-17
+1019,Riya Patel,F,61,riya.patel1019@example.com,Delhi,North,Corporate,2021-08-23
+1020,Rahul Das,M,45,rahul.das1020@example.com,Bhubaneswar,East,Consumer,2022-08-25
+1021,Aarav Gill,M,50,aarav.gill1021@example.com,Pune,West,Small Business,2022-01-01
+1022,Isha Patel,F,27,isha.patel1022@example.com,Bhubaneswar,East,Consumer,2022-02-12
+1023,Sneha Kapoor,F,38,sneha.kapoor1023@example.com,Hyderabad,South,Small Business,2024-05-11
+1024,Ananya Bansal,F,33,,Ahmedabad,West,Small Business,2022-09-22
+1025,Harpreet Verma,M,66,harpreet.verma1025@example.com,Chandigarh,North,Corporate,2021-05-22
+1026,Vikram Malhotra,M,34,vikram.malhotra1026@example.com,Chennai,South,Small Business,2021-12-05
+1027,Simran Reddy,F,63,simran.reddy1027@example.com,Mumbai,West,Small Business,2022-02-16
+1028,Meera Nair,F,32,,Hyderabad,South,Consumer,2022-05-23
+1029,Aarav Joshi,M,18,,Hyderabad,South,Consumer,2022-03-28
+1030,Priya Gupta,F,22,priya.gupta1030@example.com,Chandigarh,North,Small Business,2022-11-08
+1031,Rahul Malhotra,M,64,rahul.malhotra1031@example.com,Chennai,South,Consumer,2021-09-28
+1032,Harpreet Joshi,M,69,harpreet.joshi1032@example.com,Chennai,South,Consumer,2023-08-27
+1033,Ananya Malhotra,F,47,ananya.malhotra1033@example.com,Bengaluru,South,Consumer,2023-04-22
+1034,Priya Malhotra,F,21,priya.malhotra1034@example.com,Bhubaneswar,East,Small Business,2021-07-21
+1035,Karan Das,M,52,karan.das1035@example.com,Chandigarh,North,Consumer,2022-01-25
+1036,Pooja Singh,F,46,pooja.singh1036@example.com,Pune,West,Consumer,2021-06-04
+1037,Riya Verma,F,18,riya.verma1037@example.com,Delhi,North,Corporate,2024-01-13
+1038,Kavya Singh,F,43,kavya.singh1038@example.com,Bengaluru,South,Consumer,2022-03-14
+1039,Sneha Reddy,F,68,sneha.reddy1039@example.com,Delhi,North,Small Business,2022-06-28
+1040,Isha Reddy,F,27,isha.reddy1040@example.com,Hyderabad,South,Corporate,2023-09-24
+1041,Arjun Sharma,M,65,arjun.sharma1041@example.com,Kolkata,East,Corporate,2021-05-05
+1042,Priya Joshi,F,28,,Chennai,South,Consumer,2023-12-24
+1043,Manish Verma,M,61,manish.verma1043@example.com,Ludhiana,North,Consumer,2021-05-20
+1044,Aditya Verma,M,20,aditya.verma1044@example.com,Kolkata,East,Consumer,2024-05-02
+1045,Pooja Malhotra,F,34,pooja.malhotra1045@example.com,Kolkata,East,Consumer,2022-10-10
+1046,Karan Gupta,M,47,karan.gupta1046@example.com,Pune,West,Consumer,2022-09-07
+1047,Rohan Sharma,M,24,,Chennai,South,Corporate,2024-02-28
+1048,Arjun Kapoor,M,22,arjun.kapoor1048@example.com,Pune,West,Consumer,2022-12-16
+1049,Meera Mehta,F,63,meera.mehta1049@example.com,Ludhiana,North,Consumer,2024-01-18
+1050,Manish Sharma,M,60,manish.sharma1050@example.com,Bhubaneswar,East,Corporate,2022-09-06
+1051,Vikram Mehta,M,27,vikram.mehta1051@example.com,Chandigarh,North,Small Business,2024-02-08
+1052,Simran Gupta,F,34,simran.gupta1052@example.com,Ahmedabad,West,Consumer,2024-07-22
+1053,Rahul Bansal,M,35,,Delhi,North,Consumer,2023-05-18
+1054,Karan Das,M,28,karan.das1054@example.com,Ludhiana,North,Corporate,2022-06-21
+1055,Riya Gill,F,22,riya.gill1055@example.com,Bengaluru,South,Consumer,2021-08-18
+1056,Vikram Kapoor,M,53,vikram.kapoor1056@example.com,Delhi,North,Corporate,2024-04-07
+1057,Vikram Sharma,M,40,vikram.sharma1057@example.com,Pune,West,Consumer,2021-03-23
+1058,Kavya Malhotra,F,44,kavya.malhotra1058@example.com,Chandigarh,North,Consumer,2024-02-21
+1059,Vikram Bansal,M,44,,Mumbai,West,Small Business,2021-12-29
+1060,Karan Das,M,35,karan.das1060@example.com,Bengaluru,South,Corporate,2022-05-24
+1061,Ananya Reddy,F,30,ananya.reddy1061@example.com,Delhi,North,Small Business,2022-04-01
+1062,Siddharth Iyer,M,32,,Pune,West,Corporate,2022-04-12
+1063,Arjun Reddy,M,67,arjun.reddy1063@example.com,Ahmedabad,West,Consumer,2021-05-23
+1064,Manish Reddy,M,39,manish.reddy1064@example.com,Bhubaneswar,East,Small Business,2024-01-04
+1065,Ananya Bansal,F,20,ananya.bansal1065@example.com,Pune,West,Consumer,2022-06-28
+1066,Pooja Iyer,F,25,pooja.iyer1066@example.com,Ahmedabad,West,Consumer,2023-11-14
+1067,Harpreet Gupta,M,18,harpreet.gupta1067@example.com,Pune,West,Consumer,2023-06-13
+1068,Meera Reddy,F,57,meera.reddy1068@example.com,Chandigarh,North,Small Business,2022-11-08
+1069,Ananya Gill,F,38,ananya.gill1069@example.com,Pune,West,Consumer,2023-04-17
+1070,Isha Kapoor,F,61,isha.kapoor1070@example.com,Ludhiana,North,Consumer,2023-02-16
+1071,Sneha Joshi,F,18,sneha.joshi1071@example.com,Kolkata,East,Consumer,2024-01-28
+1072,Arjun Reddy,M,47,arjun.reddy1072@example.com,Kolkata,East,Corporate,2022-10-22
+1073,Arjun Kapoor,M,60,arjun.kapoor1073@example.com,Chennai,South,Corporate,2021-12-14
+1074,Manish Malhotra,M,70,manish.malhotra1074@example.com,Bhubaneswar,East,Corporate,2021-07-11
+1075,Kavya Malhotra,F,27,,Pune,West,Consumer,2022-02-12
+1076,Kavya Nair,F,47,kavya.nair1076@example.com,Kolkata,East,Corporate,2021-05-30
+1077,Harpreet Gupta,M,27,harpreet.gupta1077@example.com,Bengaluru,South,Consumer,2022-05-15
+1078,Ananya Das,F,47,,Bengaluru,South,Consumer,2023-11-27
+1079,Kavya Bansal,F,60,kavya.bansal1079@example.com,Chandigarh,North,Consumer,2023-08-10
+1080,Riya Joshi,F,57,riya.joshi1080@example.com,Ahmedabad,West,Small Business,2023-06-26
+1081,Manish Reddy,M,65,manish.reddy1081@example.com,Hyderabad,South,Consumer,2021-11-22
+1082,Siddharth Mehta,M,67,siddharth.mehta1082@example.com,Mumbai,West,Corporate,2022-07-22
+1083,Neha Malhotra,F,63,neha.malhotra1083@example.com,Mumbai,West,Consumer,2021-06-08
+1084,Rahul Iyer,M,26,rahul.iyer1084@example.com,Ahmedabad,West,Small Business,2021-06-15
+1085,Aditya Gill,M,44,aditya.gill1085@example.com,Ludhiana,North,Corporate,2021-05-12
+1086,Riya Nair,F,42,riya.nair1086@example.com,Bengaluru,South,Consumer,2023-05-11
+1087,Harpreet Gill,F,42,harpreet.gill1087@example.com,Delhi,North,Small Business,2024-03-25
+1088,Isha Das,F,52,isha.das1088@example.com,Bengaluru,South,Small Business,2023-05-09
+1089,Riya Das,F,32,riya.das1089@example.com,Kolkata,East,Small Business,2023-09-27
+1090,Neha Sharma,F,64,neha.sharma1090@example.com,Bengaluru,South,Consumer,2023-04-09
+1091,Siddharth Bansal,M,19,siddharth.bansal1091@example.com,Ludhiana,North,Small Business,2023-12-30
+1092,Harpreet Joshi,M,26,harpreet.joshi1092@example.com,Bhubaneswar,East,Consumer,2023-05-28
+1093,Priya Mehta,F,38,priya.mehta1093@example.com,Bengaluru,South,Consumer,2023-07-21
+1094,Aditya Mehta,M,48,,Bengaluru,South,Consumer,2021-06-17
+1095,Riya Sharma,F,67,riya.sharma1095@example.com,Ahmedabad,West,Consumer,2021-05-21
+1096,Priya Das,F,19,priya.das1096@example.com,Delhi,North,Small Business,2022-02-13
+1097,Kavya Singh,F,31,kavya.singh1097@example.com,Chennai,South,Corporate,2024-03-01
+1098,Rahul Das,M,65,rahul.das1098@example.com,Ahmedabad,West,Consumer,2024-05-28
+1099,Sneha Mehta,F,54,sneha.mehta1099@example.com,Chandigarh,North,Consumer,2022-10-01
+1100,Aditya Reddy,M,33,aditya.reddy1100@example.com,Mumbai,West,Consumer,2024-07-08
+1101,Isha Patel,F,68,isha.patel1101@example.com,Bhubaneswar,East,Corporate,2021-09-05
+1102,Priya Iyer,F,22,priya.iyer1102@example.com,Hyderabad,South,Consumer,2023-01-29
+1103,Karan Sharma,M,45,karan.sharma1103@example.com,Bengaluru,South,Corporate,2021-08-05
+1104,Siddharth Gill,M,59,siddharth.gill1104@example.com,Ludhiana,North,Consumer,2023-12-05
+1105,Riya Das,F,35,riya.das1105@example.com,Chennai,South,Consumer,2024-04-28
+1106,Kavya Patel,F,33,kavya.patel1106@example.com,Chandigarh,North,Consumer,2023-07-13
+1107,Harpreet Joshi,M,49,harpreet.joshi1107@example.com,Bhubaneswar,East,Consumer,2021-02-28
+1108,Neha Gupta,F,35,neha.gupta1108@example.com,Ahmedabad,West,Corporate,2022-11-29
+1109,Rahul Kapoor,M,23,rahul.kapoor1109@example.com,Delhi,North,Consumer,2022-01-27
+1110,Pooja Nair,F,59,pooja.nair1110@example.com,Hyderabad,South,Corporate,2023-09-03
+1111,Siddharth Das,M,43,siddharth.das1111@example.com,Delhi,North,Consumer,2022-03-30
+1112,Isha Malhotra,F,51,isha.malhotra1112@example.com,Kolkata,East,Consumer,2024-02-08
+1113,Riya Iyer,F,37,riya.iyer1113@example.com,Ahmedabad,West,Corporate,2022-07-09
+1114,Ananya Gill,F,66,ananya.gill1114@example.com,Mumbai,West,Consumer,2024-01-03
+1115,Arjun Gupta,M,66,arjun.gupta1115@example.com,Chennai,South,Consumer,2024-04-22
+1116,Isha Verma,F,29,isha.verma1116@example.com,Mumbai,West,Consumer,2023-01-10
+1117,Riya Singh,F,53,riya.singh1117@example.com,Pune,West,Consumer,2021-04-22
+1118,Vikram Malhotra,M,54,vikram.malhotra1118@example.com,Chennai,South,Consumer,2021-01-26
+1119,Neha Nair,F,34,neha.nair1119@example.com,Ahmedabad,West,Consumer,2021-04-16
+1120,Neha Verma,F,54,neha.verma1120@example.com,Chandigarh,North,Consumer,2021-06-01

@@ -1,0 +1,41 @@
+product_id,product_name,category,sub_category,brand,unit_price,unit_cost
+201,Lumen Mobile Phones Lite,Electronics,Mobile Phones,Orbit,14930.0,11239.09
+202,Orbit Mobile Phones Plus,Electronics,Mobile Phones,Vista,50890.0,33284.27
+203,Vista Smart Watches Max,Electronics,Smart Watches,Nova,81900.0,51133.31
+204,Orbit Mobile Phones Max,Electronics,Mobile Phones,Zentro,85360.0,51382.19
+205,Apex Laptops Lite,Electronics,Laptops,Vista,22730.0,15638.2
+206,Nova Smart Watches Pro,Electronics,Smart Watches,Lumen,62510.0,41724.06
+207,Orbit Headphones Max,Electronics,Headphones,Orbit,63710.0,42272.08
+208,Apex Smart Watches Max,Electronics,Smart Watches,Apex,11660.0,7068.32
+209,Lumen Mobile Phones Basic,Electronics,Mobile Phones,Zentro,6780.0,5072.51
+210,Lumen Smart Watches Plus,Electronics,Smart Watches,Pixel,62450.0,45272.09
+211,Vista Tables Max,Furniture,Tables,Lumen,4250.0,2379.85
+212,Nova Chairs Max,Furniture,Chairs,Nova,4560.0,3604.58
+213,Lumen Chairs Pro,Furniture,Chairs,Vista,15170.0,10814.35
+214,Pixel Bookcases Max,Furniture,Bookcases,Vista,24800.0,19648.14
+215,Apex Tables Max,Furniture,Tables,Vista,10990.0,6331.89
+216,Vista Bookcases Plus,Furniture,Bookcases,Nova,15870.0,11357.3
+217,Zentro Tables Basic,Furniture,Tables,Nova,4470.0,2740.56
+218,Nova Bookcases Pro,Furniture,Bookcases,Kraft,26340.0,17529.11
+219,Nova Bookcases Pro,Furniture,Bookcases,Lumen,23180.0,16373.24
+220,Pixel Bookcases Lite,Furniture,Bookcases,Nova,5670.0,3526.78
+221,Nova Pens Plus,Office Supplies,Pens,Vista,1080.0,677.9
+222,Zentro Paper Basic,Office Supplies,Paper,Zentro,380.0,288.93
+223,Lumen Pens Basic,Office Supplies,Pens,Pixel,770.0,561.45
+224,Vista Storage Pro,Office Supplies,Storage,Apex,400.0,275.13
+225,Vista Paper Max,Office Supplies,Paper,Lumen,450.0,336.38
+226,Pixel Paper Pro,Office Supplies,Paper,Pixel,460.0,287.33
+227,Vista Storage Basic,Office Supplies,Storage,Kraft,550.0,378.39
+228,Vista Pens Pro,Office Supplies,Pens,Vista,1470.0,896.26
+229,Vista Paper Basic,Office Supplies,Paper,Apex,510.0,340.8
+230,Kraft Storage Lite,Office Supplies,Storage,Pixel,1450.0,843.26
+231,Apex Men Basic,Clothing,Men,Apex,2770.0,1839.92
+232,Kraft Men Plus,Clothing,Men,Vista,2510.0,1988.68
+233,Vista Kids Max,Clothing,Kids,Pixel,680.0,429.86
+234,Lumen Kids Pro,Clothing,Kids,Zentro,470.0,266.54
+235,Zentro Women Basic,Clothing,Women,Apex,4900.0,3626.45
+236,Kraft Kids Lite,Clothing,Kids,Lumen,1710.0,952.87
+237,Vista Women Plus,Clothing,Women,Apex,2060.0,1207.97
+238,Vista Men Plus,Clothing,Men,Orbit,1120.0,786.66
+239,Pixel Women Max,Clothing,Women,Pixel,4590.0,2688.73
+240,Pixel Women Max,Clothing,Women,Apex,3430.0,2657.31
