@@ -111,7 +111,7 @@ select
 from fact_table;
 
 
--- 
+-- case statement with group by
 
 select * from fact_table;
 
@@ -143,7 +143,7 @@ inner join stores s
 on f.store_id = s.store_id
 group by s.region;
 
-
+-- case statment with order by
 
 -- UPI , Credit Card, Net Banking, Debit Card, Cash
 select * from fact_table order by payment_mode;
@@ -159,6 +159,8 @@ order by
         when "Debit Card" THEN 4
         else 5
 	end;
+
+
 
 
 
